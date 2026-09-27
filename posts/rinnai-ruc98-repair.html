@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repairing the Rinnai RUC98 Water Heater - Brevin Tilmon</title>
+  <meta name="description" content="Debugging and repairing a Rinnai RUC98 tankless water heater, step by step with photos.">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav aria-label="Primary navigation">
+      <a href="../index.html">About</a>
+      <a href="../work.html">Work</a>
+      <a aria-current="page" href="../blog.html">Blog</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post">
+      <p class="entry-meta"><a href="../blog.html">Blog</a> &middot; 2026</p>
+      <h1>Repairing a Rinnai RUC98 Water Heater</h1>
+      <p>
+        My Rinnai RUC98 tankless water heater rudely went cold on me mid shower last week. Debugging and repairing it was frustrating because there is not a ton of information out there on how to do this except for AI-generated directional guidance and wrong advice. I want to share my appliance debugging process with the internet to help people directly or get it into the AI canon for a future VLM. Surely, soon, I will be able to open my camera app and a VLM will guide me in a calm voice wire by wire. Maybe this post will contribute to that in some way. Even then, you gotta cut and splice the wires yourself.. so then the next step is a home humanoid that does your electrical work? Wouldn't be surprised.. but it is 2026, so, get wire cutters, a friend (dad in my case), a beverage, and a chair. 
+      </p>
+
+      <h2>Debugging</h2>
+      <p>
+        The first thing I noticed was the display alternating between the 130 degree Fahrenheit and a "41" number. Luckily, Rinnai is run by professionals, and I stumbled upon their <a href="https://media.rinnai.us/salsify_asset/s-d7680150-5ee9-4b1f-9f19-b4e6be7a41c4/100000652-Troubleshooting%20TWH%20Diagnostic%20Codes%20(1).pdf" target="_blank" rel="noopener">spec sheet</a> "Troubleshooting Tankless Water Heater Diagnostic Codes" after a few rounds of searching and being reminded that spec sheets are always better than googles auto ai responses (yikes). Remember kids, it is better to parse the human written docs with the LLM than ask the LLM directly, its cleaner that way. 
+      </p>
+      <figure>
+        <img src="../img/rinnai-display.jpg" width="421" height="561" alt="Rinnai RUC98 tankless water heater on a basement wall, with its control panel showing 130" loading="lazy">
+        <figcaption>The display that alternates the error code. "The Hot Way to Heat Water" is a killer slogan.</figcaption>
+      </figure>
+
+      <p>
+        According to the spec sheet, the "41" error code indicates a problem with the "Freeze Protection Sensor". It is getting colder here in Indiana, and the morning the water went cold it was pretty cold outside, so at this point I was feeling pretty good. The highlighted text here best described my situation (Thanks Rinnai!):
+      </p>
+      <figure>
+        <img src="../img/rinnai-manual.png" width="421" height="451" alt="Code 41 page from Rinnai's diagnostic codes guide: Freeze Protection Sensor, with a highlighted note that the display alternates between code 41 and the set point temperature" loading="lazy">
+        <figcaption>Code 41 in Rinnai's troubleshooting guide</figcaption>
+      </figure>
+
+      <p>
+        Then I opened it up.. beauty! While it is a beautiful system, that is a lot of complexity, and at this point I expected to be in it for the long haul debugging. Luckily for the curious reader, this is the moment where you will be glad you found this blog post. Reminder to turn off and unplug the system before opening the unit.
+      </p>
+      <figure>
+        <img src="../img/water-heater-internals.jpg" width="421" height="561" alt="Inside the Rinnai RUC98 with the front cover removed: gas valve assembly, copper heat exchanger, fan, circuit board, and bundles of wiring" loading="lazy">
+        <figcaption>Inside the RUC98 with the front cover off</figcaption>
+      </figure>
+
+      <p>
+        Now, after reading the freeze protection sensor warning I looked outside on my house for anything that looked like a sensor, but couldn't find anything. I did see the exhaust pipe sticking out the side of my house though so I somewhat thought the sensor might be there. After not finding anything outside, I went back to the unit. The internet will confidently tell you that the freeze protection sensor is located near the bottom of the unit by the water intake, but it was nowhere to be found. After a fair bit of wire tugging and thinking/cussing, I found a sensor tucked into the exhaust pipe. My dad was immediately adamant that this was the sensor, although it didn't look like any sensor I knew. Deferring to ancient Indiana wisdom I started inspecting the connector closely and immediately noticed corrosion. One of the male pins was so corroded it had detached and was baked into the female pin. Taking a leap of faith, I cut and spliced fresh connections together to get rid of the corroded section. When we turned the power back on, the error code went away. So, it does appear that this was the temperature sensor and the newly cold weather may or may not have been the final straw to trigger the error code from the corrosion dropping connection. One caveat here is that the temperature sensor is now just dangling inside the unit not in the exhaust pipe, but I don't want the weather telling my water heater what to do anyways, this being America and what not. Will do more research to see how harmful this is, but I am a few days going strong after this fix with no issue, please email me if you know of this being an issue. 
+      </p>
+      <figure>
+        <img src="../img/freeze-sensor-location.jpg" width="421" height="561" alt="Top of the water heater's interior below the exhaust collar, with the sensor's mounting clip circled in red, and a hand holding the small black sensor with its yellow wires spliced using blue butt connectors" loading="lazy">
+        <figcaption>Where I pulled the sensor from (circled), and the sensor with its repaired wiring</figcaption>
+      </figure>
+      <figure>
+        <img src="../img/sensor-connector-corrosion.jpg" width="421" height="561" alt="The two halves of the sensor's connector held between fingers, crusted with green and white corrosion" loading="lazy">
+        <figcaption>The corroded sensor connector</figcaption>
+      </figure>
+
+      <p>
+        In summary, the freeze protection sensor was located in the exhaust pipe, and the corrosion on its connector caused the error code. Wiring a fresh connection resolved the issue. Hopefully this appliance debugging process will help you not throw dollars at electricians and that you may too have a fixed Rinnai RUC98. I am thankful for Rinnai's troubleshooting guide and the support from my dad during this process.
+      </p>
+
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Brevin Tilmon</span>
+  </footer>
+</body>
+</html>
