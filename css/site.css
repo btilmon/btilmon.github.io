@@ -36,7 +36,7 @@ body {
   color: var(--heading);
 }
 
-/* Links: accent color, no underline (only the About/Blog nav is underlined) */
+/* Links: accent color, no underline (only the Home/Blog nav is underlined) */
 a {
   color: var(--link);
   text-decoration: none;
@@ -152,6 +152,10 @@ p {
 .pub-thumb {
   display: block;
   padding-top: 3px;
+}
+
+.pub-thumb picture {
+  display: block;
 }
 
 .pub-thumb img,

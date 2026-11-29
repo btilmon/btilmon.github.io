@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brevin Tilmon</title>
   <meta name="description" content="Brevin Tilmon: 3D reconstruction, rendering, and computational imaging.">
-  <link rel="stylesheet" href="css/site.css?v=20261129b">
+  <link rel="stylesheet" href="css/site.css?v=20261129c">
 </head>
 <body>
   <header class="site-header">
     <nav aria-label="Primary navigation">
-      <a aria-current="page" href="index.html">About</a>
+      <a aria-current="page" href="index.html">Home</a>
       <a href="blog.html">Blog</a>
     </nav>
   </header>
@@ -37,10 +37,11 @@
       <ol class="pub-list">
         <li class="pub">
           <div class="pub-thumb">
-            <video width="960" height="566" autoplay muted loop playsinline disablepictureinpicture aria-label="Quidient Hail marking hail dents on a car hood">
-              <source src="resources/quidient-hail.mp4" type="video/mp4">
-              <source src="resources/quidient-hail.webm" type="video/webm">
-            </video>
+            <!-- Animated image, not <video>: phones in low-power/data-saver modes block video autoplay but still animate images -->
+            <picture>
+              <source srcset="resources/quidient-hail.avif" type="image/avif">
+              <img src="resources/quidient-hail.webp" alt="Quidient Hail marking hail dents on a car hood" width="480" height="282">
+            </picture>
           </div>
           <div class="pub-body">
             <h3 class="pub-title"><a href="https://quidient.com/quidient-reality/" target="_blank" rel="noopener">Quidient Hail</a></h3>
