@@ -154,10 +154,6 @@ p {
   padding-top: 3px;
 }
 
-.pub-thumb picture {
-  display: block;
-}
-
 .pub-thumb img,
 .pub-thumb video {
   display: block;

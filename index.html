@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brevin Tilmon</title>
   <meta name="description" content="Brevin Tilmon: 3D reconstruction, rendering, and computational imaging.">
-  <link rel="stylesheet" href="css/site.css?v=20261129c">
+  <link rel="stylesheet" href="css/site.css?v=20261129d">
 </head>
 <body>
   <header class="site-header">
@@ -26,7 +26,6 @@
       <p>
         <a href="Brevin_Tilmon_CV.pdf">CV</a> &middot;
         <a href="mailto:brevinjt@gmail.com">Email</a> &middot;
-        <a href="https://github.com/btilmon">GitHub</a> &middot;
         <a href="https://scholar.google.com/citations?user=-bgfLW4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
       </p>
     </section>
@@ -37,11 +36,11 @@
       <ol class="pub-list">
         <li class="pub">
           <div class="pub-thumb">
-            <!-- Animated image, not <video>: phones in low-power/data-saver modes block video autoplay but still animate images -->
-            <picture>
-              <source srcset="resources/quidient-hail.avif" type="image/avif">
-              <img src="resources/quidient-hail.webp" alt="Quidient Hail marking hail dents on a car hood" width="480" height="282">
-            </picture>
+            <!-- A video plays smoothly (hardware decoded). If a phone blocks autoplay or can't play MP4,
+                 the script at the end of this page swaps in resources/quidient-hail.webp, which always animates. -->
+            <video id="hail-video" width="640" height="378" autoplay muted loop playsinline disablepictureinpicture aria-label="Quidient Hail marking hail dents on a car hood">
+              <source src="resources/quidient-hail.mp4" type="video/mp4">
+            </video>
           </div>
           <div class="pub-body">
             <h3 class="pub-title"><a href="https://quidient.com/quidient-reality/" target="_blank" rel="noopener">Quidient Hail</a></h3>
@@ -195,5 +194,35 @@
   <footer class="site-footer">
     <span>&copy; 2026 Brevin Tilmon</span>
   </footer>
+
+  <script>
+    // Phones in Low Power or data-saver mode block video autoplay, and some browsers can't play MP4.
+    // In those cases, replace the Quidient Hail video with its animated WebP version.
+    (function () {
+      var video = document.getElementById("hail-video");
+      if (!video) return;
+      var swapped = false;
+      function useAnimatedImage() {
+        if (swapped) return;
+        swapped = true;
+        var img = document.createElement("img");
+        img.src = "resources/quidient-hail.webp";
+        img.alt = video.getAttribute("aria-label");
+        img.width = 400;
+        img.height = 236;
+        video.replaceWith(img);
+      }
+      // The MP4 can't be used here (format not supported or download failed).
+      var source = video.querySelector("source");
+      if (source) source.addEventListener("error", useAnimatedImage);
+      // Autoplay refused (Low Power Mode, data saver).
+      var attempt = video.play();
+      if (attempt && attempt.catch) attempt.catch(useAnimatedImage);
+      // Safety net: still stopped, or no usable source, after 3 s.
+      setTimeout(function () {
+        if (video.paused || video.networkState === video.NETWORK_NO_SOURCE) useAnimatedImage();
+      }, 3000);
+    })();
+  </script>
 </body>
 </html>
