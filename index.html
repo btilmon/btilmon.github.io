@@ -3,15 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Brevin Tilmon - About</title>
-  <meta name="description" content="About Brevin Tilmon.">
+  <title>Brevin Tilmon</title>
+  <meta name="description" content="Brevin Tilmon: 3D reconstruction, rendering, and computational imaging.">
   <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
   <header class="site-header">
     <nav aria-label="Primary navigation">
       <a aria-current="page" href="index.html">About</a>
-      <a href="work.html">Work</a>
       <a href="blog.html">Blog</a>
     </nav>
   </header>
@@ -21,21 +20,174 @@
       <h1 id="page-title">Brevin Tilmon</h1>
 
       <p>
-        I am currently a Staff Scientist at <a href="https://quidient.com/">Quidient</a> where I lead reconstruction and rendering development for our products. Generally, my experience and interests are in computer vision, machine learning, and 3D/2D imaging systems. I try to make detailed blogs for projects from my free time here and post links to work projects I am involved in.
+        I am currently a Staff Scientist at <a href="https://quidient.com/">Quidient</a> where I lead reconstruction and rendering development for our products. Generally, my experience and interests are in computer vision, machine learning, and 3D/2D imaging systems. I received my PhD from the <a href="https://focus.ece.ufl.edu/">FOCUS Lab</a> advised by Prof. Sanjeev Koppal. I try to make detailed blogs for projects from my free time here and post links to work projects I am involved in.
       </p>
 
-
-        <p>
-          <a href="Brevin_Tilmon_CV.pdf">CV</a> &middot;
-          <a href="mailto:brevinjt@gmail.com">Email</a> &middot;
-          <a href="https://github.com/btilmon">GitHub</a> &middot;
-          <a href="https://scholar.google.com/citations?user=-bgfLW4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-        </p>
-
+      <p>
+        <a href="Brevin_Tilmon_CV.pdf">CV</a> &middot;
+        <a href="mailto:brevinjt@gmail.com">Email</a> &middot;
+        <a href="https://github.com/btilmon">GitHub</a> &middot;
+        <a href="https://scholar.google.com/citations?user=-bgfLW4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      </p>
     </section>
 
-    <section class="about-collage" aria-label="Photo collage">
-      <img src="img/pics/collage_mosaic.jpg" alt="Collage of landscape and travel photos">
+    <section aria-labelledby="work-title">
+      <h2 id="work-title" class="section-title">Selected Work</h2>
+
+      <ol class="pub-list">
+        <li class="pub">
+          <div class="pub-thumb">
+            <video width="960" height="566" autoplay muted loop playsinline disablepictureinpicture aria-label="Quidient Hail marking hail dents on a car hood">
+              <source src="resources/quidient-hail.mp4" type="video/mp4">
+              <source src="resources/quidient-hail.webm" type="video/webm">
+            </video>
+          </div>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://quidient.com/quidient-reality/" target="_blank" rel="noopener">Quidient Hail</a></h3>
+            <p class="pub-desc">Quidient Hail allows any car owner with a smart phone to easily capture automotive damage in minutes using a fun, gamified interface. The resulting Reality Model&trade; can be quickly shared with insurance companies and repair shops.</p>
+          </div>
+        </li>
+
+        <li class="pub">
+          <a class="pub-thumb" href="https://arxiv.org/abs/2607.18151" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="resources/pcon-thumbnail.jpg" alt="Grid of PCon scene reconstructions: cars, trucks, statues, a shopping arcade, and rooms" width="800" height="589">
+          </a>
+          <div class="pub-body">
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2607.18151" target="_blank" rel="noopener">Plenoptic Condensation: A Novel Approach to Generalized Scene Reconstruction</a></h3>
+            <p class="pub-authors"><b>Brevin Tilmon</b>, Alex DeJournett, John Leffingwell, Scott Ackerson</p>
+            <p class="pub-desc">PCon adaptively condenses a "soup" of simple scene elements into structured ones. On a damaged car hood, it is over twice as accurate as state-of-the-art Neural SDF and Gaussian Splatting methods, with a 35&nbsp;&micro;m damage profile error.</p>
+          </div>
+        </li>
+
+        <!--
+          Entries below are hidden. To show one, delete the comment-start line just
+          above its <li> and the comment-end line just below its </li>.
+          Thumbnails show about 200 px wide; any aspect ratio works.
+        -->
+
+        <!--
+        <li class="pub">
+          <a class="pub-thumb" href="pubs/dissertation.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="resources/uf-logo.jpg" alt="" width="1300" height="1291" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <h3 class="pub-title">Foveated Computational Imaging</h3>
+            <p class="pub-authors"><b>Brevin Tilmon</b></p>
+            <p class="pub-venue">PhD dissertation, University of Florida, 2023</p>
+            <p class="pub-desc">Adaptive visual attention and foveated sensing.</p>
+            <p class="pub-links">
+              <a href="pubs/dissertation.pdf" target="_blank" rel="noopener">Paper</a>
+            </p>
+          </div>
+        </li>
+        -->
+
+        <!--
+        <li class="pub">
+          <a class="pub-thumb" href="e3d.html" tabindex="-1" aria-hidden="true">
+            <img src="resources/e3d-2.png" alt="" width="326" height="352" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <h3 class="pub-title">Energy Efficient Adaptive 3D Sensing</h3>
+            <p class="pub-authors"><b>Brevin Tilmon</b>, Zhanghao Sun, Sanjeev Koppal, Yicheng Wu, Georgios Evangelidis, Ramzi Zahreddine, Gurunandan Krishnan, Sizhuo Ma, Jian Wang</p>
+            <p class="pub-venue">CVPR 2023</p>
+            <p class="pub-desc">Adaptive active depth sensing that jointly optimizes range, power consumption, and eye safety.</p>
+            <p class="pub-links">
+              <a href="pubs/CVPR_2023_Energy_Efficient_Adaptive_3D_Sensing.pdf" target="_blank" rel="noopener">Paper</a>
+              <a href="e3d.html">Project</a>
+              <a href="https://github.com/btilmon/holoCu" target="_blank" rel="noopener">Code</a>
+            </p>
+          </div>
+        </li>
+        -->
+
+        <!--
+        <li class="pub">
+          <a class="pub-thumb" href="https://focus.ece.ufl.edu/saccadecam/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="resources/iccv-logo.png" alt="" width="483" height="460" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <h3 class="pub-title">SaccadeCam: Adaptive Visual Attention for Monocular Depth Sensing</h3>
+            <p class="pub-authors"><b>Brevin Tilmon</b>, Sanjeev Koppal</p>
+            <p class="pub-venue">ICCV 2021</p>
+            <p class="pub-desc">Adaptive monocular depth sensing inspired by visual attention.</p>
+            <p class="pub-links">
+              <a href="https://arxiv.org/abs/2103.12981" target="_blank" rel="noopener">Paper</a>
+              <a href="https://focus.ece.ufl.edu/saccadecam/" target="_blank" rel="noopener">Project</a>
+            </p>
+          </div>
+        </li>
+        -->
+
+        <!--
+        <li class="pub">
+          <a class="pub-thumb" href="https://focus.ece.ufl.edu/foveating-cameras/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="resources/foveacam.png" alt="" width="739" height="470" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <h3 class="pub-title">FoveaCam: A MEMS Mirror Enabled Foveating Camera</h3>
+            <p class="pub-authors"><b>Brevin Tilmon</b>, Eakta Jain, Silvia Ferrari, Sanjeev Koppal</p>
+            <p class="pub-venue">TPAMI 2021 &middot; ICCP 2020</p>
+            <p class="pub-desc">A foveating camera system enabled by a fast MEMS mirror.</p>
+            <p class="pub-links">
+              <a href="pubs/FoveaCam_PAMI.pdf" target="_blank" rel="noopener">Paper</a>
+              <a href="https://focus.ece.ufl.edu/foveating-cameras/" target="_blank" rel="noopener">Project</a>
+            </p>
+          </div>
+        </li>
+        -->
+
+        <!--
+        <li class="pub">
+          <a class="pub-thumb" href="https://www.francescopittaluga.com/adaptivelidar/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="resources/3dv-logo.png" alt="" width="484" height="354" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <h3 class="pub-title">Towards a MEMS-based Adaptive LIDAR</h3>
+            <p class="pub-authors">Francesco Pittaluga, Zaid Tasneem, Justin Folden, <b>Brevin Tilmon</b>, Ayan Chakrabarti, Sanjeev Koppal</p>
+            <p class="pub-venue">3DV 2020</p>
+            <p class="pub-desc">Adaptive LIDAR using MEMS-based scene-dependent scanning.</p>
+            <p class="pub-links">
+              <a href="https://arxiv.org/pdf/2003.09545.pdf" target="_blank" rel="noopener">Paper</a>
+              <a href="https://www.francescopittaluga.com/adaptivelidar/index.html" target="_blank" rel="noopener">Project</a>
+            </p>
+          </div>
+        </li>
+        -->
+
+        <!--
+        <li class="pub">
+          <a class="pub-thumb" href="pubs/tci20.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="resources/tci-logo.png" alt="" width="196" height="183" loading="lazy">
+          </a>
+          <div class="pub-body">
+            <h3 class="pub-title">Design and Calibration of a Fast Flying-Dot Projector for Dynamic Light Transport Acquisition</h3>
+            <p class="pub-authors">Kristofer Henderson, Xiaomeng Liu, Justin Folden, <b>Brevin Tilmon</b>, Suren Jayasuriya, Sanjeev Koppal</p>
+            <p class="pub-venue">Transactions on Computational Imaging 2020</p>
+            <p class="pub-desc">A calibrated projector for dynamic light transport capture.</p>
+            <p class="pub-links">
+              <a href="pubs/tci20.pdf" target="_blank" rel="noopener">Paper</a>
+            </p>
+          </div>
+        </li>
+        -->
+
+        <!-- No thumbnail yet: put an <img> inside this entry's empty pub-thumb span. -->
+        <!--
+        <li class="pub">
+          <span class="pub-thumb"></span>
+          <div class="pub-body">
+            <h3 class="pub-title">Novel Approach of Wavelet Analysis for Nonlinear Ultrasonic Measurements and Fatigue Assessment of Jet Engine Components</h3>
+            <p class="pub-authors">Gheorghe Bunget, <b>Brevin Tilmon</b>, Andrew Yee, Dylan Stewart, James Rogers, Matthew Webster, Kevin Farinholt, Fritz Friedersdorf, Marc Pepi, Anindya Ghoshal</p>
+            <p class="pub-venue">American Institute of Physics 2018</p>
+            <p class="pub-desc">Wavelet analysis for ultrasonic measurements and fatigue assessment.</p>
+            <p class="pub-links">
+              <a href="https://pubs.aip.org/aip/acp/article/1949/1/070003/819768/Novel-approach-of-wavelet-analysis-for-nonlinear" target="_blank" rel="noopener">Paper</a>
+            </p>
+          </div>
+        </li>
+        -->
+      </ol>
     </section>
   </main>
 
